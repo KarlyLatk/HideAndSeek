@@ -3,7 +3,7 @@ package org.example;
 import java.util.ArrayList;
 
 public class BinarySearch {
-    // Binary search function that returns the location of key given an ArrayList
+    // Binary search function that returns the location of "gold" given an ArrayList
     // If key is not present, the function returns -1
     public int binarySearch(ArrayList<Fuzzy> list){
         int low = 0;

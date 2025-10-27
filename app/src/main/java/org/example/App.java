@@ -17,5 +17,10 @@ public class App {
       int testThree = linear.linearSearch(randomFuzzies);
       int testFour = binary.binarySearch(randomFuzzies);
 
+      System.out.println(testOne);
+      System.out.println(testTwo);
+      System.out.println(testThree);
+      System.out.println(testFour);
+
   }
 }
