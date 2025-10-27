@@ -13,13 +13,12 @@ public class App {
       ArrayList<Fuzzy> randomFuzzies = generator.randomizedRainbowFuzzies();
 
       int testOne = linear.linearSearch(sortedFuzzies);
-      int testTwo = binary.binarySearch(sortedFuzzies);
-      int testThree = linear.linearSearch(randomFuzzies);
-      int testFour = binary.binarySearch(randomFuzzies);
-
       System.out.println(testOne);
+      int testTwo = binary.binarySearch(sortedFuzzies);
       System.out.println(testTwo);
+      int testThree = linear.linearSearch(randomFuzzies);
       System.out.println(testThree);
+      int testFour = binary.binarySearch(randomFuzzies);
       System.out.println(testFour);
 
   }
